@@ -1,0 +1,51 @@
+{
+    "common": {
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "retry": "Retry",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "save": "Save",
+        "delete": "Delete",
+        "edit": "Edit",
+        "back": "Back",
+        "next": "Next",
+        "done": "Done",
+        "ok": "OK"
+    },
+    "auth": {
+        "login": "Login",
+        "logout": "Logout",
+        "username": "Username",
+        "password": "Password",
+        "loginButton": "Sign In",
+        "loginError": "Invalid username or password",
+        "loggingIn": "Signing in...",
+        "logoutConfirm": "Are you sure you want to logout?",
+        "welcomeBack": "Welcome back!",
+        "enterCredentials": "Please enter your credentials to continue"
+    },
+    "home": {
+        "title": "Home",
+        "welcome": "Welcome, {{name}}!",
+        "goToSettings": "Go to Settings"
+    },
+    "settings": {
+        "title": "Settings",
+        "language": "Language",
+        "theme": "Theme",
+        "lightTheme": "Light",
+        "darkTheme": "Dark",
+        "selectLanguage": "Select Language",
+        "selectTheme": "Select Theme",
+        "preferences": "Preferences",
+        "account": "Account"
+    },
+    "validation": {
+        "required": "This field is required",
+        "minLength": "Must be at least {{min}} characters",
+        "maxLength": "Must be at most {{max}} characters",
+        "invalidEmail": "Invalid email address",
+        "invalidUsername": "Invalid username"
+    }
+}
